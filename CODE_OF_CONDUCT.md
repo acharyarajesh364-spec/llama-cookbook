@@ -1,5 +1,5 @@
 # Code of Conduct
-
+https://github.com/meta-llama/llama-cookbook.git
 ## Our Pledge
 
 In the interest of fostering an open and welcoming environment, we as
